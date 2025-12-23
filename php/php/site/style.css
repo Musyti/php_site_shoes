@@ -1,0 +1,7 @@
+body { font-family: Arial; margin: 0; padding: 0; }
+header { background: #333; color: white; padding: 10px; text-align: center; }
+nav a { color: white; margin: 0 10px; }
+main { padding: 20px; }
+.product, .product-card, .cart-item { border: 1px solid #ccc; padding: 10px; margin: 10px; }
+button { background: #4CAF50; color: white; border: none; padding: 10px; cursor: pointer; }
+input { padding: 5px; margin: 5px; }
